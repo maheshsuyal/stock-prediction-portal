@@ -1,0 +1,21 @@
+
+
+
+body{
+background-color: #020617;
+color: aliceblue;
+}
+
+.btn-register {
+  background-color: #10B981;
+  color: white;
+  border: 1px solid #10B981;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-register:hover {
+  background-color: white;
+  color: #10B981;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4);
+}
