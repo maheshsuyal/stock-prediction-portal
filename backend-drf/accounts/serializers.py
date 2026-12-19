@@ -7,6 +7,13 @@ class UserSerializer(serializers.ModelSerializer):
     class Meta:
         model = User
         fields = ['username','email','password']
+    
+    def validate_email(self, email_value):
+
+        if User.objects.filter(email=email_value).exists():
+            raise serializers.ValidationError("Email already exists.")
+
+        return email_value
         
     def create(self,validated_data):
         # User.objects.create() = save the password in plain text
